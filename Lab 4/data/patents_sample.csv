@@ -1,0 +1,31 @@
+patent_number,country,title,assignee,grant_year,times_cited,status,url,summary,technology
+DEMO-0001,US,Smart irrigation controller,AgriTech Labs,2012,4,Active,,Учебная запись для демонстрации поиска: smart irrigation controller.,agriculture
+DEMO-0002,EP,Solar panel cleaning system,HelioWorks,2014,8,Active,,Учебная запись для демонстрации поиска: solar panel cleaning system.,energy
+DEMO-0003,US,Compact water purification unit,ClearWater Inc.,2015,12,Active,,Учебная запись для демонстрации поиска: compact water purification unit.,environment
+DEMO-0004,JP,Wearable health monitor,MediSense,2016,18,Active,,Учебная запись для демонстрации поиска: wearable health monitor.,medicine
+DEMO-0005,US,Autonomous warehouse robot,RoboLogix,2017,22,Active,,Учебная запись для демонстрации поиска: autonomous warehouse robot.,robotics
+DEMO-0006,EP,Battery thermal management,VoltCore,2017,19,Active,,Учебная запись для демонстрации поиска: battery thermal management.,energy
+DEMO-0007,KR,Flexible display module,PixelFlex,2018,24,Active,,Учебная запись для демонстрации поиска: flexible display module.,electronics
+DEMO-0008,US,Machine vision inspection,OptiCheck,2018,29,Active,,Учебная запись для демонстрации поиска: machine vision inspection.,AI
+DEMO-0009,CN,Low-power sensor network,NetSense,2019,31,Active,,Учебная запись для демонстрации поиска: low-power sensor network.,electronics
+DEMO-0010,EP,Biodegradable packaging material,GreenPack,2019,27,Active,,Учебная запись для демонстрации поиска: biodegradable packaging material.,materials
+DEMO-0011,US,Neural network accelerator,ComputeAI,2020,43,Active,,Учебная запись для демонстрации поиска: neural network accelerator.,AI
+DEMO-0012,JP,Electric vehicle charging station,E-Motion,2020,38,Active,,Учебная запись для демонстрации поиска: electric vehicle charging station.,transport
+DEMO-0013,US,Remote patient monitoring platform,MediSense,2020,41,Active,,Учебная запись для демонстрации поиска: remote patient monitoring platform.,medicine
+DEMO-0014,EP,Wind turbine blade design,AeroWind,2021,47,Active,,Учебная запись для демонстрации поиска: wind turbine blade design.,energy
+DEMO-0015,CN,Smart traffic signal controller,UrbanFlow,2021,45,Active,,Учебная запись для демонстрации поиска: smart traffic signal controller.,transport
+DEMO-0016,US,Privacy-preserving data analysis,SecureData,2021,52,Active,,Учебная запись для демонстрации поиска: privacy-preserving data analysis.,AI
+DEMO-0017,KR,Micro-LED display structure,PixelFlex,2022,58,Active,,Учебная запись для демонстрации поиска: micro-led display structure.,electronics
+DEMO-0018,EP,Carbon capture membrane,CleanAir,2022,61,Active,,Учебная запись для демонстрации поиска: carbon capture membrane.,environment
+DEMO-0019,US,Collaborative industrial robot,RoboLogix,2022,65,Active,,Учебная запись для демонстрации поиска: collaborative industrial robot.,robotics
+DEMO-0020,JP,Solid-state battery cell,VoltCore,2022,69,Active,,Учебная запись для демонстрации поиска: solid-state battery cell.,energy
+DEMO-0021,US,Generative model training method,ComputeAI,2023,74,Pending,,Учебная запись для демонстрации поиска: generative model training method.,AI
+DEMO-0022,EP,Recyclable composite material,GreenPack,2023,71,Pending,,Учебная запись для демонстрации поиска: recyclable composite material.,materials
+DEMO-0023,CN,Autonomous delivery vehicle,UrbanFlow,2023,78,Pending,,Учебная запись для демонстрации поиска: autonomous delivery vehicle.,transport
+DEMO-0024,US,Early disease detection model,MediSense,2023,83,Pending,,Учебная запись для демонстрации поиска: early disease detection model.,medicine
+DEMO-0025,KR,Edge computing processor,ComputeAI,2024,91,Pending,,Учебная запись для демонстрации поиска: edge computing processor.,electronics
+DEMO-0026,US,Adaptive robotic gripper,RoboLogix,2024,88,Pending,,Учебная запись для демонстрации поиска: adaptive robotic gripper.,robotics
+DEMO-0027,EP,Direct air capture module,CleanAir,2024,96,Pending,,Учебная запись для демонстрации поиска: direct air capture module.,environment
+DEMO-0028,JP,High-density battery separator,VoltCore,2024,102,Pending,,Учебная запись для демонстрации поиска: high-density battery separator.,energy
+DEMO-0029,US,Federated learning framework,SecureData,2025,113,Pending,,Учебная запись для демонстрации поиска: federated learning framework.,AI
+DEMO-0030,EP,Smart grid balancing system,HelioWorks,2025,108,Pending,,Учебная запись для демонстрации поиска: smart grid balancing system.,energy
